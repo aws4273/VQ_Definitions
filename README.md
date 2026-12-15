@@ -11,24 +11,43 @@ Initial release is limited, with more ECUs to be added over time.
 > ECU can damage property, cause injury, make a vehicle unsafe or illegal to operate, and void
 > warranties. These files are provided for **non-commercial use only**.
 
+> **New to this?** Three repos work together for the Nissan VQ40DE V6 ECU — use them in order:
+> 1. **[VQ_Flasher](https://github.com/aws4273/VQ_Flasher)** — connect to the ECU and **back up your stock tune**. *Start here.*
+> 2. **VQ40 Definitions** (you are here) — open that backup in TunerPro to view and edit the tune.
+> 3. **[VQ_Patch](https://github.com/aws4273/VQ_Patch)** — add extra features to your image.
+>
+> You need your **own** backup, read from **your own** ECU, to use these definitions. VQ_Flasher's
+> README has a short [glossary](https://github.com/aws4273/VQ_Flasher#jargon-briefly) if the terms are new.
+
+---
+
+## How you can help
+
+I can build definitions for you from a **full `.bin` read**. The best way to help is to send one
+from an ECU that doesn't have a definition yet. To get your ECU added:
+
+1. In **[VQ_Flasher](https://github.com/aws4273/VQ_Flasher)**, run **ECU Info** on the **ECU**
+   page, then do a **full 1 MB read** — it saves a backup `.bin` automatically.
+2. Click **Save…** under the Output panel to save that session's log to a file.
+3. **Zip both files** — the backup `.bin` and the saved log — and email them to
+   **aws427301@gmail.com**.
+
+Only send a read of **your own** vehicle, and don't post it publicly — a stock `.bin` contains
+your **VIN**, which is why it goes by email rather than an Issue.
+
+For questions or problems, open an [Issue](../../issues) and include the **Cal ID** — but please
+don't attach `.bin` files there.
+
+No warranty and no guaranteed response — this is a hobby project shared as is.
+
 ---
 
 ## What's in here
 
-```
-VQ_Definitions/
-├─ Definitions/
-│   └─ 19BE2A.xdf                 TunerPro definition for the 19BE2A ECU (more XDFs added here over time)
-├─ Tuning Guides/
-│   └─ 19BE2A_tuning_guide.html   Plain-English tuning guide for the 19BE2A (open in a browser)
-├─ VQ40 Cal IDs.csv               Reference list of VQ40 calibration IDs across model years
-├─ README.md
-└─ LICENSE
-```
-
 ### `Definitions/`
 [TunerPro](https://www.tunerpro.net/) XDF definitions, one per ECU. Open an XDF in TunerPro (RT or
-desktop) alongside a BIN read from a matching ECU to view and edit the calibration.
+desktop) alongside a BIN read from a matching ECU to view and edit the calibration. In TunerPro:
+**File → Open Bin**, then **XDF → Load Definition File**.
 
 Each definition is **partial** — only the structures that have been reverse-engineered so
 far are included — and every item carries an **honest confidence tag** in its title:
