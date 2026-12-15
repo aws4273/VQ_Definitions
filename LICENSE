@@ -1,0 +1,43 @@
+VQ40 Definitions License
+Based on the MIT License, with a non-commercial restriction.
+
+Copyright (c) 2026 aws4273
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and the associated documentation and data files (the "Files"), to
+deal in the Files for NON-COMMERCIAL purposes only, including without limitation
+the rights to use, copy, modify, merge, publish, and distribute copies of the
+Files, and to permit persons to whom the Files are furnished to do so, subject to
+the following conditions:
+
+1. Attribution. The above copyright notice and this entire permission and license
+   notice shall be included in all copies or substantial portions of the Files.
+
+2. Non-commercial use only. The Files, in whole or in part, and any modified or
+   derivative versions of them, may NOT be used for commercial purposes.
+   "Commercial purposes" includes, without limitation: sale of the Files; licensing
+   the Files for a fee; and any use intended for or resulting in commercial
+   advantage, monetary compensation, or profit.
+
+3. No commercial derivation. The Files, in whole or in part, may NOT be used as a
+   reference, source, dataset, or basis to create, train, develop, or generate any
+   commercial tool, software, product, service, or other item or service that is
+   sold, licensed for a fee, or otherwise offered for commercial advantage or
+   profit.
+
+THE FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+FILES OR THE USE OR OTHER DEALINGS IN THE FILES.
+
+ADDITIONAL DISCLAIMER OF LIABILITY. The Files describe and enable modifications to
+motor-vehicle engine control unit (ECU) calibrations. Using the Files to modify a
+vehicle may damage property, cause serious injury or death, render a vehicle unsafe
+or inoperable, violate emissions, safety, warranty, or other laws and regulations,
+and void manufacturer warranties. You use the Files entirely AT YOUR OWN RISK. You
+are solely responsible for determining the suitability of the Files for your
+purpose, for any consequences of their use, and for compliance with all applicable
+laws and regulations. This project is not affiliated with, authorized by, or
+endorsed by Nissan Motor Co., Ltd. or any of its affiliates.
