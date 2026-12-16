@@ -1,8 +1,7 @@
 # VQ40 Definitions
 
 Community reverse-engineering and tuning definitions for the Nissan **VQ40DE** engine ECU family —
-the 4.0 L V6 used in the Xterra, Frontier, Pathfinder, and related vehicles (and rebadges such as the
-Suzuki Equator). The goal of this repository is to collect **TunerPro definitions (XDFs) for every
+the 4.0 L V6 used in the Xterra, Frontier, Pathfinder, and related vehicles. The goal of this repository is to collect **TunerPro definitions (XDFs) for every
 VQ40 ECU we can find or build**, together with the reference material needed to use them.
 
 Initial release is limited, with more ECUs to be added over time.
@@ -10,6 +9,7 @@ Initial release is limited, with more ECUs to be added over time.
 > ⚠️ **Read the Liability Release and License below before using anything here.** Modifying an engine
 > ECU can damage property, cause injury, make a vehicle unsafe or illegal to operate, and void
 > warranties. These files are provided for **non-commercial use only**.
+> No warranty and no guaranteed response — this is a hobby project shared as is.
 
 > **New to this?** Three repos work together for the Nissan VQ40DE V6 ECU — use them in order:
 > 1. **[VQ_Flasher](https://github.com/aws4273/VQ_Flasher)** — connect to the ECU and **back up your stock tune**. *Start here.*
@@ -28,30 +28,15 @@ Initial release is limited, with more ECUs to be added over time.
 
 ## How you can help
 
-I can build definitions for you from a **full `.bin` read**. The best way to help is to send one
-from an ECU that doesn't have a definition yet. To get your ECU added:
+I can build definitions for you from a **full `.bin` read**. See **[VQ_Flasher](https://github.com/aws4273/VQ_Flasher)** 
 
-1. In **[VQ_Flasher](https://github.com/aws4273/VQ_Flasher)**, run **ECU Info** on the **ECU**
-   page, then do a **full 1 MB read** — it saves a backup `.bin` automatically.
-2. Click **Save…** under the Output panel to save that session's log to a file.
-3. **Zip both files** — the backup `.bin` and the saved log — and email them to
-   **aws427301@gmail.com**.
-
-Only send a read of **your own** vehicle, and don't post it publicly — a stock `.bin` contains
-your **VIN**, which is why it goes by email rather than an Issue.
-
-For questions or problems, open an [Issue](../../issues) and include the **Cal ID** — but please
-don't attach `.bin` files there.
-
-No warranty and no guaranteed response — this is a hobby project shared as is.
 
 ---
 
 ## What's in here
 
 ### `Definitions/`
-[TunerPro](https://www.tunerpro.net/) XDF definitions, one per ECU. Open an XDF in TunerPro (RT or
-desktop) alongside a BIN read from a matching ECU to view and edit the calibration. In TunerPro:
+[TunerPro](https://www.tunerpro.net/) XDF definitions. Open an XDF in TunerPro alongside a BIN read from a matching ECU to view and edit the calibration. In TunerPro:
 **File → Open Bin**, then **XDF → Load Definition File**.
 
 Each definition is **partial** — only the structures that have been reverse-engineered so
@@ -67,8 +52,7 @@ Treat `[?]` / `[!]` items as unverified, and confirm `[~]` scalings on the vehic
 number. Each XDF's header explains how to read it.
 
 ### `Tuning Guides/`
-Plain-language walkthroughs of what a calibration actually does and how to approach tuning it (pedal
-feel, drive-by-wire behaviour, deceleration fuel cut / rev-hang, idle, and more). Open the `.html`
+Plain-language walkthroughs of what a calibration actually does and how to approach tuning it. Open the `.html`
 files in any web browser.
 
 ---
