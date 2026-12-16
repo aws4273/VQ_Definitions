@@ -71,25 +71,6 @@ Plain-language walkthroughs of what a calibration actually does and how to appro
 feel, drive-by-wire behaviour, deceleration fuel cut / rev-hang, idle, and more). Open the `.html`
 files in any web browser.
 
-### `VQ40 Cal IDs.csv`
-A reference catalog of VQ40DE calibration (software) IDs for the Xterra, Frontier, and related models,
-cross-referencing part numbers, ROM IDs, and the drivetrain / feature configuration each one belongs
-to. GitHub renders this file as a **searchable, sortable table** — just click it above.
-
-Columns:
-
-| Column | Meaning |
-|--------|---------|
-| `record_type` | `calibration` (a usable ECM cal) or `excluded` (e.g. the 4-cylinder QR25 ECMs, listed only to rule them out). |
-| `model`, `model_year` | Vehicle and year range the calibration applies to. |
-| `latest_software_pn` | Latest Nissan software part number (`23710-xxxxx`). |
-| `latest_rom_id` | The ROM ID reported by the ECU for that software. |
-| `older_or_service_pns_that_flash_to_it` | Earlier / service part numbers that supersede to the latest. |
-| `drive`, `trans`, `cruise`, `vdc` | Drivetrain (2WD/4WD), transmission (AT/MT), and feature flags. |
-| `emissions`, `fuel_or_other`, `techinfo_config`, `bulletins` | Extra configuration detail where known. |
-| `source` | Where the entry came from (`CAT` = parts catalog, `INF` = service info, `RR` = RomRaider, etc.). |
-| `notes` | Caveats, conflicts between sources, and anything uncertain. |
-
 ---
 
 ## Contributing
